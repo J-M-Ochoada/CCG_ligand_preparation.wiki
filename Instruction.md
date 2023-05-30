@@ -1,0 +1,3 @@
+1) linecount5.cpp and linecount5_cluster.sh - These two scripts are used to count very large text files up to 5 billion lines.  Place the two scripts in the folder of files you want to count. Run the shell script ./linecount5_cluster.sh and it will compile the C++ code and count the number of lines in all the files in the folder.  Note: this is currently set up to count files with chemaxon .cxsmiles files.  This can be modified as you desire.
+
+2) 
